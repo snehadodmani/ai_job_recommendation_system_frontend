@@ -1,0 +1,146 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+}
+
+.container {
+    width: 100%;
+    max-width: 650px;
+    padding: 30px;
+}
+
+h1 {
+    text-align: center;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 14px;
+    opacity: 0.9;
+    margin-bottom: 30px;
+}
+
+.subtitle span {
+    font-size: 12px;
+    opacity: 0.8;
+}
+
+.form-card {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 25px;
+    border-radius: 12px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+label span {
+    font-size: 12px;
+    opacity: 0.7;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+}
+
+input::placeholder {
+    color: #aaa;
+}
+
+button {
+    margin-top: 25px;
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background: #00c6ff;
+    background: linear-gradient(90deg, #00c6ff, #0072ff);
+    color: white;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 114, 255, 0.6);
+}
+
+#loading {
+    display: none;
+    text-align: center;
+    margin-top: 25px;
+    font-size: 14px;
+}
+
+#results {
+    margin-top: 30px;
+}
+
+.job-card {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.job-card h4 {
+    margin: 0 0 8px 0;
+}
+
+.job-card p {
+    margin: 4px 0;
+    font-size: 14px;
+}
+
+.skill-gap {
+    background: rgba(0, 0, 0, 0.35);
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.skill-gap ul {
+    padding-left: 20px;
+}
+
+.skill-gap li {
+    font-size: 14px;
+}
+
+.error {
+    text-align: center;
+    color: #ffb3b3;
+}
+
+footer {
+    text-align: center;
+    margin-top: 35px;
+    font-size: 12px;
+    opacity: 0.7;
+}
+

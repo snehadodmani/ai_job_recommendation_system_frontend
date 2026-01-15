@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>AI Job Recommendation System</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🤖 AI Job Recommendation System</h1>
+        <p class="subtitle">
+            Skill-based job recommendations for students & freshers  
+            <br><span>Aligned with SDG 8 – Decent Work & Economic Growth</span>
+        </p>
+
+        <form id="jobForm" class="form-card">
+
+            <label>🛠 Skills <span>(comma separated)</span></label>
+            <input 
+                type="text" 
+                id="skills" 
+                placeholder="Python, SQL, Machine Learning"
+                required
+            />
+
+            <label>🎓 Education</label>
+            <input 
+                type="text" 
+                id="education" 
+                placeholder="BSc Computer Science"
+            />
+
+            <label>💼 Experience</label>
+            <input 
+                type="text" 
+                id="experience" 
+                placeholder="Fresher / 1 year"
+            />
+
+            <label>🎯 Career Interest</label>
+            <input 
+                type="text" 
+                id="interest" 
+                placeholder="Data Science, Web Development"
+            />
+
+            <button type="submit">🔍 Get Job Recommendations</button>
+        </form>
+
+        <p id="loading">⏳ Analyzing your profile...</p>
+
+        <div id="results"></div>
+
+        <footer>
+            <p>
+                ⚠️ Recommendations are guidance, not guarantees  
+                <br>© 2026 AI Job Recommendation System
+            </p>
+        </footer>
+    </div>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+</html>
